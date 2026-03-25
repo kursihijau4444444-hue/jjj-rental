@@ -1,0 +1,736 @@
+/**
+ * jjj rental - Stylesheet
+ * Rental Motor & Mobil Bandung
+ */
+
+/* Reset & Base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f5f7fb;
+  color: #111827;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Layout dasar */
+header {
+  position: relative;
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.25)),
+    url("../assets/images/Alam1.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+  padding: 32px 16px 72px;
+  min-height: 360px;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 16px 40px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.brand-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  object-fit: contain;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.25);
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 13px;
+}
+
+.nav-link {
+  color: #dbeafe;
+  opacity: 0.9;
+  transition: opacity 0.12s ease, text-decoration-color 0.12s ease;
+}
+
+.nav-link:hover {
+  opacity: 1;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.nav-cta {
+  background: #f97316;
+  color: #111827;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.4);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+.nav-cta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.5);
+  background: #fb923c;
+}
+
+.brand {
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 18px;
+}
+
+.nav-tagline {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1.2fr);
+  gap: 32px;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar-right {
+    gap: 12px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .nav-cta {
+    padding: 6px 10px;
+    font-size: 11px;
+  }
+}
+
+/* Hero right card refinement */
+.hero-card {
+  background: rgba(15, 23, 42, 0.88);
+  border-radius: 24px;
+  padding: 20px 20px 22px;
+}
+
+.hero-card-main {
+  margin-bottom: 12px;
+}
+
+.hero-title {
+  font-size: clamp(28px, 4vw, 36px);
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.hero-subtitle {
+  font-size: 15px;
+  max-width: 460px;
+  opacity: 0.95;
+  margin-bottom: 20px;
+}
+
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 12px;
+}
+
+.hero-badge {
+  background: rgba(15, 23, 42, 0.25);
+  border-radius: 999px;
+  padding: 6px 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  backdrop-filter: blur(10px);
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.btn-primary {
+  background: #f97316;
+  color: #111827;
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-weight: 600;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.4);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.5);
+  background: #fb923c;
+}
+
+.hero-note {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.hero-card {
+  background: rgba(15, 23, 42, 0.8);
+  border-radius: 20px;
+  padding: 18px 18px 20px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.7);
+  color: #e5e7eb;
+}
+
+.hero-card-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.85;
+}
+
+.hero-card-main {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero-card-list {
+  font-size: 13px;
+  list-style: none;
+  margin-bottom: 10px;
+}
+
+.hero-card-list li {
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #60a5fa;
+  flex-shrink: 0;
+}
+
+.hero-card-footnote {
+  font-size: 11px;
+  opacity: 0.75;
+}
+
+/* Main */
+main {
+  margin-top: -32px;
+}
+
+.section {
+  padding: 36px 0 12px;
+}
+
+.section-header {
+  margin-bottom: 22px;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 750;
+  margin-bottom: 4px;
+  color: #0f172a;
+}
+
+.section-subtitle {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Layanan */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+}
+
+.service-card {
+  background: linear-gradient(145deg, #e0f2fe 0%, #eff6ff 45%, #ffffff 100%);
+  border-radius: 16px;
+  padding: 14px 14px 16px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  border: 1px solid #dbeafe;
+  font-size: 13px;
+}
+
+.service-card-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #111827;
+}
+
+.service-card-desc {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Vehicle cards (motor & mobil) */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+  margin-top: 16px;
+}
+
+/* Extra spacing between Motor and Mobil sections */
+#mobil {
+  padding-top: 24px;
+  margin-top: 8px;
+}
+
+#mobil .section-header {
+  text-align: center;
+}
+
+#mobil .section-title {
+  display: inline-block;
+  padding: 6px 18px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #dbeafe 0%, #eff6ff 40%, #ffffff 100%);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.16);
+  position: relative;
+}
+
+#mobil .section-title::after {
+  content: none;
+}
+
+/* Decorative lines around Rental Mobil title only */
+#mobil .section-title::before,
+#mobil .section-title::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #93c5fd);
+}
+
+#mobil .section-title::before {
+  left: -72px;
+}
+
+#mobil .section-title::after {
+  right: -72px;
+  background: linear-gradient(to right, #93c5fd, transparent);
+}
+
+/* Highlight style for Rental Motor */
+#motor .section-header {
+  text-align: center;
+}
+
+#motor .section-title {
+  display: inline-block;
+  padding: 6px 18px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #dbeafe 0%, #eff6ff 40%, #ffffff 100%);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.16);
+  position: relative;
+}
+
+#motor .section-title::after {
+  content: none;
+}
+
+/* Decorative dots around main Rental Motor title (not package titles) */
+#motor .section-header .section-title::before,
+#motor .section-header .section-title::after {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #fb923c;
+  box-shadow: 0 0 0 4px rgba(251, 146, 60, 0.25);
+}
+
+#motor .section-header .section-title::before {
+  left: -18px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#motor .section-header .section-title::after {
+  right: -18px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#motor .section-subtitle,
+#motor .info-text {
+  text-align: center;
+}
+
+#motor .section-subtitle {
+  font-weight: 500;
+  font-size: 15px;
+  color: #1f2937;
+  margin-top: 36px;
+}
+
+#motor .info-text {
+  font-size: 14px;
+  color: #111827;
+}
+
+/* Extra spacing below Rental Motor heading */
+#motor {
+  padding-top: 36px;
+}
+
+/* Spacing for package titles under Rental Motor */
+#motor > h3.section-title {
+  margin-top: 48px !important;
+}
+
+/* Improve visibility of texts under Rental Mobil */
+#mobil .section-subtitle {
+  text-align: center;
+  font-weight: 500;
+  font-size: 15px;
+  color: #1f2937;
+  margin-top: 12px;
+}
+
+#mobil .info-text {
+  text-align: center;
+  font-size: 15px;
+  color: #000000;
+  margin-top: 8px;
+}
+
+.vehicle-card {
+  background: #1e3a8a;
+  color: #ffffff;
+  border-radius: 20px;
+  padding: 18px 18px 20px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.45);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.vehicle-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.4), transparent 55%);
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.vehicle-card-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.vehicle-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 40px rgba(15, 23, 42, 0.6);
+}
+
+.vehicle-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.vehicle-name {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.vehicle-tag {
+  font-size: 10px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(248, 250, 252, 0.6);
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  opacity: 0.9;
+}
+
+.vehicle-img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.vehicle-spec {
+  font-size: 12px;
+  opacity: 0.92;
+  margin-bottom: 10px;
+}
+
+.vehicle-divider {
+  height: 1px;
+  background: rgba(248, 250, 252, 0.6);
+  margin: 8px 0 10px;
+  opacity: 0.8;
+}
+
+.vehicle-prices {
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.vehicle-prices-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2px;
+}
+
+.vehicle-prices-label {
+  opacity: 0.9;
+}
+
+.vehicle-prices-value {
+  font-weight: 600;
+}
+
+.vehicle-note {
+  font-size: 10px;
+  opacity: 0.85;
+  margin-bottom: 8px;
+}
+
+.vehicle-bottom-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.vehicle-price-main {
+  font-size: 13px;
+  font-weight: 500;
+  color: #e5e7eb;
+  line-height: 1.4;
+}
+
+.vehicle-price-main::after {
+  content: "Cukup klik booking, lalu diskusikan durasi dan harga dengan admin.";
+  display: block;
+  font-size: 11px;
+  font-weight: 400;
+  opacity: 0.9;
+  margin-top: 2px;
+}
+
+.vehicle-price-main span {
+  font-size: 10px;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.btn-book {
+  background: #f97316;
+  color: #111827;
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-weight: 600;
+  font-size: 11px;
+  border: none;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.6);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+.btn-book:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.7);
+  background: #fb923c;
+}
+
+.info-text {
+  font-size: 12px;
+  color: #4b5563;
+  margin-top: 8px;
+}
+
+/* Kontak & lokasi section */
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.6fr);
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.contact-block {
+  background: linear-gradient(145deg, #e0f2fe 0%, #eff6ff 45%, #ffffff 100%);
+  border-radius: 16px;
+  padding: 16px 16px 18px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07);
+  border: 1px solid #dbeafe;
+  font-size: 13px;
+}
+
+.contact-title {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #111827;
+}
+
+.contact-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.contact-list li {
+  margin-bottom: 4px;
+}
+
+.contact-highlight {
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+/* Map */
+.contact-map {
+  margin-top: 20px;
+}
+
+.map-embed-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.16);
+}
+
+.map-embed-wrapper iframe {
+  display: block;
+  width: 100%;
+  height: 360px;
+  border: 0;
+}
+
+@media (max-width: 768px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .map-embed-wrapper iframe {
+    height: 260px;
+  }
+}
+
+/* Footer */
+footer {
+  padding: 16px;
+  font-size: 11px;
+  color: #6b7280;
+  text-align: center;
+}
+
+/* Floating WhatsApp button */
+.floating-wa {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 20;
+}
+
+.floating-wa-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #22c55e;
+  color: #052e16;
+  padding: 10px 16px;
+  border-radius: 999px;
+  box-shadow: 0 16px 40px rgba(22, 163, 74, 0.5);
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  border: none;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+.floating-wa-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 20px 48px rgba(22, 163, 74, 0.6);
+  background: #4ade80;
+}
+
+.wa-circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  border: 2px solid rgba(5, 46, 22, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+}
